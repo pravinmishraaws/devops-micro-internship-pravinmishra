@@ -8,7 +8,7 @@ Part of the DevOps Micro Internship (DMI) with Agentic AI
 
 **Submission deadline:** 28 Nov 2026  
 
-**Submission link:** [To be added by the DMI team]
+**Submission link:** [Click here](https://docs.google.com/forms/d/e/1FAIpQLSfNQlcGeESHw9vCvh29FQ-oxm6XeekPdW_KKAdIuLyPyPg3KQ/viewform?usp=header)
 
 ## Student Details
 
