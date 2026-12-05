@@ -24,11 +24,11 @@ Add your screenshot here.
 
 ---
 
-# Task 2 — Provision Ubuntu VM (20.04) with Correct Networking
+# Task 2 — Provision Ubuntu VM with Correct Networking
 
 ## Goal
 
-Create an Ubuntu 20.04 LTS VM (size B1s) with a Network Security Group allowing SSH (22, restricted to your IP where possible) and HTTP (80).
+Create an Ubuntu VM with a Network Security Group allowing SSH (22, restricted to your IP where possible) and HTTP (80).
 
 ### Evidence
 
@@ -120,7 +120,7 @@ Add your screenshot here.
 
 ---
 
-# Task 8 — Basic Hardening (Recommended)
+# Task 8 — Basic Hardening
 
 ## Goal
 
@@ -128,7 +128,7 @@ Restrict the SSH Network Security Group rule to your IP if not already restricte
 
 ### Evidence
 
-#### Screenshot 10 (optional) — Network Security Group rule showing SSH restricted to your IP
+#### Screenshot 10 — Network Security Group rule showing SSH restricted to your IP
 
 Add your screenshot here.
 
@@ -182,7 +182,7 @@ Add your screenshot here.
 - [ ] Task 5: React app built successfully (Screenshot 6)
 - [ ] Task 6: Nginx configured with SPA routing support (Screenshots 7 & 8)
 - [ ] Task 7: App verified via the VM public IP, including route refresh (Screenshot 9)
-- [ ] Task 8: SSH hardening applied (Screenshot 10, optional)
+- [ ] Task 8: SSH hardening applied (Screenshot 10)
 - [ ] No sensitive data exposed
 
 ---
