@@ -28,7 +28,11 @@ Add your screenshot here.
 
 Write one line for each role: PO (what you prioritized), SM (how you ensured process), Dev Lead (what you built), DevOps Lead (how you shipped).
 
-Write your answer here.
+- PO: Prioritized the most important features based on project requirements.
+- SM: Ensured the team followed the Agile process and completed tasks on time.
+- Dev Lead: Designed and developed the required project features.
+- DevOps Lead: Managed deployment and ensured the application was successfully shipped.
+Is this conversation helpful so far?
 
 ---
 
